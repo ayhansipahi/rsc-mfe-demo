@@ -25,7 +25,7 @@
     "@smithy/hash-node": "4.5.2",
     "@smithy/signature-v4": "5.7.5",
     "aws-jwt-verify": "5.2.1",
-    "hono": "4.13.16"
+    "hono": "4.13.28"
   },
   "peerDependencies": {
     "react": "^19.2.8",
